@@ -36,3 +36,5 @@ Installing front-end dependencies. package.json handles dependencies for the rea
 # Configure React as your Rails frontend
 
 Step 5 in the [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ruby-on-rails-project-with-a-react-frontend)
+* Rails, with the help of the Webpacker gem, bundles all your JavaScript code into packs. These can be found in the packs directory at `app/javascript/packs`. You can link these packs in Rails views using the `javascript_pack_tag helper`, and you can link stylesheets imported into the packs using the `stylesheet_pack_tag` helper. To create an entry point to your React environment, you will add one of these packs to your application layout.
+* Adding the JavaScript pack to your application’s header makes all your JavaScript code available and executes the code in your `Index.jsx` file on the page whenever you run the app. Along with the JavaScript pack, you also added a `meta viewport` tag to control the dimensions and scaling of pages on your application.
