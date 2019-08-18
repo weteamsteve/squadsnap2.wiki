@@ -1,5 +1,9 @@
 Welcome to the squadsnap2 wiki!
 
+Referencing [https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ruby-on-rails-project-with-a-react-frontend](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ruby-on-rails-project-with-a-react-frontend) for starting this application with a Rails backend, React frontend.
+
+***
+
 Created with 
 `rails new rails_react_recipe -d=postgresql -T --webpack=react --skip-coffee`
 
@@ -8,4 +12,10 @@ Created with
 * The `--webpack` instructs Rails to preconfigure for JavaScript with the webpack bundler, in this case specifically for a React application.
 * The `--skip-coffee` asks Rails not to set up CoffeeScript, which is not needed for this tutorial.
 
+***
+
 package.json handles dependencies for the react application.
+
+***
+
+The `database.yml` file found in `config/database.yml` contains database details like database name for different development environments. Rails specifies a database name for the different development environments by appending an underscore (_) followed by the environment name to your app’s name. You can always change any environment database name to whatever you prefer.
