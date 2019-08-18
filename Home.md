@@ -17,7 +17,7 @@ Created with
 The `database.yml` file found in `config/database.yml` contains database details like database name for different development environments. Rails specifies a database name for the different development environments by appending an underscore (_) followed by the environment name to your app’s name. You can always change any environment database name to whatever you prefer.
 
 * `sudo -u postgres psql` (to login postgres)
-* inside postgres `create role squadsnap2 with createdb login password 'password2';` then exit
+* inside postgres `create role squadsnap2 with createdb login password '*********';` then exit. password is in ~/.bashrc
 * rake db:create
 * rake db:migrate
 * rake db:seed
