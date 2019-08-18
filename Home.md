@@ -81,3 +81,8 @@ Step 7 in the [guide](https://www.digitalocean.com/community/tutorials/how-to-se
 * Create components for viewing recipes
 * Create seeds in `/db/seeds.rb`
 * The component to view all recipes will make a HTTP request to the `index` action in the `RecipesController` to get a list of all recipes. These recipes will then be displayed in cards on the page.
+* Create `/app/javascript/components/Recipes.jsx`
+* Inside the constructor, we are initializing a state object that holds the state of your recipes, which on initialization is an empty array (`[]`).
+* Next, add a `componentDidMount` method in the Recipe class. The [componentDidMount](https://reactjs.org/docs/react-component.html#componentdidmount) method is a React lifecycle method that is called immediately after a component is mounted. In this lifecycle method, you will make a call to fetch all your recipes.
+* In your `componentDidMount` method, you made an HTTP call to fetch all recipes using the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). If the response is successful, the application saves the array of recipes to the recipe state. If there’s an error, it will redirect the user to the homepage.
+* Finally, add a render method in the `Recipe` class. The [render](https://reactjs.org/docs/react-component.html#render) method holds the React elements that will be evaluated and displayed on the browser page when a component is rendered. In this case, the `render` method will render cards of recipes from the component state.
