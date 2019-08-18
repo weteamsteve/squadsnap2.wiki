@@ -25,3 +25,4 @@ The `database.yml` file found in `config/database.yml` contains database details
 # Frontend
 
 Installing front-end dependencies. package.json handles dependencies for the react application..
+* `yarn add react-router-dom bootstrap jquery popper.js`
