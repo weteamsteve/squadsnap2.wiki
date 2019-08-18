@@ -57,3 +57,10 @@ Step 6 in the [guide](https://www.digitalocean.com/community/tutorials/how-to-se
 Going to implement recipes first then convert it to squads afterwards.
 * Now that you have set up a React frontend for your application, in this step you'll create a Recipe model and controller. The recipe model will represent the database table that will hold information about the user's recipes while the controller will receive and handle requests to create, read, update, or delete recipes. When a user requests a recipe, the recipe controller receives this request and passes it to the recipe model, which retrieves the requested data from the database. The model then returns the recipe data as a response to the controller. Finally, this information is displayed in the browser.
 * `rails generate model Recipe name:string ingredients:text instruction:text image:string`
+* `rails generate controller api/v1/Recipes index create show destroy -j=false -y=false --skip-template-engine --no-helper`
+  * In this command, you created a Recipes controller in an `api/v1` directory with an `index`, `create`, `show`, and `destroy` action. The index action will handle fetching all your recipes, the create action will be responsible for creating new recipes, the show action will fetch a single recipe, and the destroy action will hold the logic for deleting a recipe.
+  * You also passed some flags to make the controller more lightweight, including:
+    * `-j=false` which instructs Rails to skip generating associated JavaScript files.
+    * `-y=false` which instructs Rails to skip generating associated stylesheet files.
+    * `--skip-template-engine` which instructs Rails to skip generating Rails view files, since React is handling your front-end needs.
+    * `--no-helper`, which instructs Rails to skip generating a helper file for your controller.
