@@ -74,3 +74,8 @@ Going to implement recipes first then convert it to squads afterwards.
   * In the new lines of code, you created a private recipe method. The recipe method uses ActiveRecord’s `find` method to find a recipe whose `id` matches the `id` provided in the `params` and assigns it to an instance variable `@recipe`. In the `show` action, you checked if a recipe is returned by the `recipe` method and sent it as a JSON response, or sent an error if it was not.
   * In the `destroy` action, you did something similar using Ruby’s safe navigation operator `&.`, which avoids `nil` errors when calling a method. This let's you delete a recipe only if it exists, then send a message as a response.
   * In this step, you created a model and controller for your recipes. You’ve written all the logic needed to work with recipes on the backend. In the next section, you'll create components to view your recipes.
+
+# Viewing Recipes (creating frontend for the model)
+
+Step 7 in the [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ruby-on-rails-project-with-a-react-frontend)
+* Create components for viewing recipes
