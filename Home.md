@@ -79,3 +79,5 @@ Going to implement recipes first then convert it to squads afterwards.
 
 Step 7 in the [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ruby-on-rails-project-with-a-react-frontend)
 * Create components for viewing recipes
+* Create seeds in `/db/seeds.rb`
+* The component to view all recipes will make a HTTP request to the `index` action in the `RecipesController` to get a list of all recipes. These recipes will then be displayed in cards on the page.
