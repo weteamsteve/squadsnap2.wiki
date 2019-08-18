@@ -54,4 +54,6 @@ Step 5 in the [guide](https://www.digitalocean.com/community/tutorials/how-to-se
 # Creating the Recipe Controller and Model
 
 Step 6 in the [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ruby-on-rails-project-with-a-react-frontend)
+Going to implement recipes first then convert it to squads afterwards.
 * Now that you have set up a React frontend for your application, in this step you'll create a Recipe model and controller. The recipe model will represent the database table that will hold information about the user's recipes while the controller will receive and handle requests to create, read, update, or delete recipes. When a user requests a recipe, the recipe controller receives this request and passes it to the recipe model, which retrieves the requested data from the database. The model then returns the recipe data as a response to the controller. Finally, this information is displayed in the browser.
+* `rails generate model Recipe name:string ingredients:text instruction:text image:string`
