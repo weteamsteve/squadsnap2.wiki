@@ -64,3 +64,4 @@ Going to implement recipes first then convert it to squads afterwards.
     * `-y=false` which instructs Rails to skip generating associated stylesheet files.
     * `--skip-template-engine` which instructs Rails to skip generating Rails view files, since React is handling your front-end needs.
     * `--no-helper`, which instructs Rails to skip generating a helper file for your controller.
+* Next modify the route file. In this route file, you modified the HTTP verb of the `create` and `destroy` routes so that it can `post` and `delete` data. You also modified the routes for the `show` and `destroy` action by adding an `:id` parameter into the route. `:id` will hold the identification number of the recipe you want to read or delete.
