@@ -26,3 +26,13 @@ The `database.yml` file found in `config/database.yml` contains database details
 
 Installing front-end dependencies. package.json handles dependencies for the react application..
 * `yarn add react-router-dom bootstrap jquery popper.js`
+
+# The meat and potatoes
+
+* `rails g controller Homepage index`
+* update `config/routes.rb`
+
+
+# Configure React as your Rails frontend
+
+Step 5 in the [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ruby-on-rails-project-with-a-react-frontend)
