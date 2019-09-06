@@ -5,7 +5,7 @@ Referencing [https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ru
 # Creation
 
 Created with 
-`rails new rails_react_recipe -d=postgresql -T --webpack=react --skip-coffee`
+`rails new squadsnap2 -d=postgresql -T --webpack=react --skip-coffee`
 
 * The `-d` flag specifies the preferred database engine, which in this case is PostgreSQL.
 * The `-T` flag instructs Rails to skip the generation of test files, since you won’t be writing tests for the purposes of * this tutorial. This command is also suggested if you want to use a Ruby testing tool different from the one Rails provides.
